@@ -1,4 +1,4 @@
-import { ExternalLink, Github, Calendar, Code, Database, Globe, Shield, Video, Brain } from 'lucide-react';
+import { ExternalLink, Github, Calendar, Code, Database, Globe, Shield, Video, Brain, Mic, FileCheck } from 'lucide-react';
 
 const statusStyle = (status: string) => {
   if (status === 'In Production') return 'bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200';
@@ -8,6 +8,39 @@ const statusStyle = (status: string) => {
 
 const Projects = () => {
   const projects = [
+    {
+      title: "AI Voice Agent Platform for Outbound Insurance Calls",
+      description: "Multi-tenant platform that runs AI-driven outbound voice campaigns in English and Tamil: campaign management, live telephony, real-time speech AI, and post-call reporting.",
+      duration: "2026 - Present",
+      status: "In Production",
+      technologies: ["FastAPI", "PostgreSQL", "Pipecat", "Sarvam STT/TTS", "Google Gemini", "EnableX", "React", "Docker", "AWS"],
+      features: [
+        "Real-time STT, LLM and TTS pipeline (Pipecat, Sarvam, Gemini) with about 0.5-0.8s to first audio on the greeting",
+        "Three-service architecture: FastAPI/PostgreSQL backend, React admin UI, and a stateless telephony orchestrator",
+        "Multi-tenant campaign engine with scripts, personas, guardrails, scheduling, retries, callbacks and role-based access",
+        "Automatic language switching and TTS failover to keep calls running when a provider fails",
+        "Pluggable telephony layer (Exotel, FreJun, EnableX) with WebSocket media streaming and recordings in S3",
+        "Post-call transcripts, outcome classification, human-handoff routing, cost tracking and reports"
+      ],
+      icon: <Mic className="w-6 h-6" />,
+      liveUrl: "#"
+    },
+    {
+      title: "AI Life Insurance Underwriting Automation",
+      description: "Document-to-decision pipeline that classifies and extracts data from underwriting documents with generative AI, validates it against rules, and produces an underwriting analysis for human review.",
+      duration: "2026 - Present",
+      status: "In Production",
+      technologies: ["FastAPI", "PostgreSQL", "Google Gemini", "AWS S3", "APScheduler", "React", "Docker", "Nginx"],
+      features: [
+        "Extracts structured data from 12 underwriting document types (proposal form, Aadhaar, PAN, ITR, salary slip, lab reports and more)",
+        "Rule interpreter that turns Excel rule books into machine-checkable rules, with a daily scheduler that activates and expires them",
+        "AI underwriting analysis returning rule-by-rule reasons, insights and a summary for the underwriter",
+        "Staged workflow with human-in-the-loop review, audit trail and a derived case status",
+        "Retry with backoff on model calls and validation layers to cut failed extractions"
+      ],
+      icon: <FileCheck className="w-6 h-6" />,
+      liveUrl: "#"
+    },
     {
       title: "AI Document Extraction Platform",
       description: "AI-powered platform that ingests insurance exposure workbooks (PDF, Excel, Word, scanned images) and extracts structured data using Google Gemini LLM with multi-stage validation, normalization, and quality scoring.",

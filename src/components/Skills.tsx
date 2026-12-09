@@ -15,6 +15,7 @@ const Skills = () => {
         { name: "Django REST Framework", level: 90 },
         { name: "FastAPI", level: 88 },
         { name: "Flask", level: 85 },
+        { name: "SQLAlchemy (async) / Alembic", level: 82 },
         { name: "Celery", level: 80 },
         { name: "Redis", level: 80 },
         { name: "Microservices", level: 80 }
@@ -24,7 +25,7 @@ const Skills = () => {
       title: "Cloud & DevOps",
       skills: [
         { name: "Docker / Docker Compose", level: 80 },
-        { name: "AWS EC2", level: 78 },
+        { name: "AWS (EC2, RDS, S3)", level: 80 },
         { name: "GitHub Actions / CI/CD", level: 80 },
         { name: "Nginx", level: 75 },
         { name: "MinIO S3", level: 82 },
@@ -44,6 +45,8 @@ const Skills = () => {
     {
       title: "AI / GenAI & ML",
       skills: [
+        { name: "Real-time Voice AI (Pipecat, STT/LLM/TTS)", level: 80 },
+        { name: "RAG / pgvector / Embeddings", level: 82 },
         { name: "Gemini AI", level: 82 },
         { name: "OLLAMA (Open-source LLMs)", level: 80 },
         { name: "Scikit-learn", level: 85 },

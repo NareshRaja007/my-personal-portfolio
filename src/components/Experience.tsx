@@ -11,13 +11,17 @@ const Experience = () => {
       duration: "March 2026 - Present",
       location: "Current Position",
       responsibilities: [
+        "Built an AI voice-calling platform for outbound insurance campaigns with live English and Tamil conversations over a real-time STT, LLM and TTS pipeline (Pipecat, Sarvam, Gemini), with about 0.5-0.8s to first audio",
+        "Built an AI underwriting automation pipeline that extracts data from 12 underwriting document types with Gemini, adds human review, and runs rule-based underwriting analysis",
         "Designed and developed an end-to-end AI document extraction pipeline integrating Google Gemini LLM with structured validation rules across ingestion, extraction, normalization, and output stages",
         "Built RESTful APIs using FastAPI for file validation, async extraction, master file management, and address verification",
         "Implemented class code assignment using sentence-transformer embeddings and cosine similarity (pgvector) with fuzzy fallback matching against class code databases and US address masters",
         "Developed multi-sheet Excel output with per-record quality flags, severity scoring, and data quality metrics for insurance exposure workbooks",
         "Integrated OCR preprocessing for rotated, skewed, and watermarked documents with confidence-based correction and non-Latin character detection",
         "Built React frontend with real-time extraction status tracking, flag visualization, and Excel/JSON result download",
-        "Managed AWS S3 storage with presigned URL generation for secure file access and reference data management"
+        "Managed AWS S3 storage with presigned URL generation for secure file access and reference data management",
+        "Deployed services on AWS (EC2, RDS, S3) with Docker Compose, Nginx and TLS, and fixed production incidents through log-based root-cause analysis",
+        "Delivered multiple internal AI proofs of concept and feature additions across projects, taking validated ideas through to production"
       ]
     },
     {
