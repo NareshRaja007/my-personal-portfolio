@@ -158,7 +158,7 @@ const Projects = () => {
   const visible = filter === 'All' ? projects : projects.filter((p) => p.category === filter);
 
   return (
-    <section id="projects" className="py-20 bg-gray-50 dark:bg-gray-800">
+    <section id="projects" className="py-20 bg-gray-50 dark:bg-gray-900/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Work"
@@ -188,7 +188,7 @@ const Projects = () => {
           })}
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <div className="reveal grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {visible.map((project) => (
             <article
               key={project.title}

@@ -29,7 +29,7 @@ const About = () => {
   ];
 
   return (
-    <section id="about" className="py-20 bg-white dark:bg-gray-900">
+    <section id="about" className="py-20 bg-white dark:bg-gray-950">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Profile"
@@ -37,7 +37,7 @@ const About = () => {
           subtitle="Passionate about creating innovative software solutions that make a difference"
         />
 
-        <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+        <div className="reveal grid md:grid-cols-2 gap-8 md:gap-12 items-center">
           <div>
             <h3 className="text-2xl font-bold text-gray-800 dark:text-white mb-6">
               Senior Software Engineer
@@ -62,18 +62,18 @@ const About = () => {
             </p>
             
             <div className="flex flex-wrap gap-3">
-              <span className="bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 px-4 py-2 rounded-full text-sm font-medium">Python</span>
-              <span className="bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 px-4 py-2 rounded-full text-sm font-medium">FastAPI</span>
-              <span className="bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 px-4 py-2 rounded-full text-sm font-medium">Django REST</span>
-              <span className="bg-yellow-100 dark:bg-yellow-900 text-yellow-800 dark:text-yellow-200 px-4 py-2 rounded-full text-sm font-medium">GenAI / LLM</span>
-              <span className="bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 px-4 py-2 rounded-full text-sm font-medium">PostgreSQL</span>
-              <span className="bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 px-4 py-2 rounded-full text-sm font-medium">AWS / Docker</span>
+              <span className="font-mono text-xs px-3 py-1.5 rounded-md border border-gray-200 dark:border-gray-800 text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-900">Python</span>
+              <span className="font-mono text-xs px-3 py-1.5 rounded-md border border-gray-200 dark:border-gray-800 text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-900">FastAPI</span>
+              <span className="font-mono text-xs px-3 py-1.5 rounded-md border border-gray-200 dark:border-gray-800 text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-900">Django REST</span>
+              <span className="font-mono text-xs px-3 py-1.5 rounded-md border border-gray-200 dark:border-gray-800 text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-900">GenAI / LLM</span>
+              <span className="font-mono text-xs px-3 py-1.5 rounded-md border border-gray-200 dark:border-gray-800 text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-900">PostgreSQL</span>
+              <span className="font-mono text-xs px-3 py-1.5 rounded-md border border-gray-200 dark:border-gray-800 text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-900">AWS / Docker</span>
             </div>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {highlights.map((highlight, index) => (
-              <div key={index} className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg hover:shadow-md transition-shadow duration-300">
+              <div key={index} className="bg-gray-50 dark:bg-gray-900 border border-gray-200/70 dark:border-gray-800 p-6 rounded-2xl hover:border-blue-300 dark:hover:border-blue-700 transition-colors duration-300">
                 <div className="text-blue-600 dark:text-blue-400 mb-4">
                   {highlight.icon}
                 </div>

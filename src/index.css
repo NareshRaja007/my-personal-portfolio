@@ -3,5 +3,42 @@
 @tailwind utilities;
 
 html {
-  scroll-padding-top: 4rem; /* offset for fixed header (h-16 = 64px) */
+  scroll-padding-top: 4.5rem; /* offset for fixed header */
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer utilities {
+  /* Fine engineering grid used behind the hero */
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, rgb(148 163 184 / 0.12) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(148 163 184 / 0.12) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .mask-fade {
+    mask-image: radial-gradient(ellipse at center, black 40%, transparent 75%);
+  }
+}
+
+/* Scroll reveal: elements start hidden only when JS has marked the page ready */
+.js-reveal .reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.js-reveal .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js-reveal .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

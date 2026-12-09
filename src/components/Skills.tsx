@@ -46,7 +46,7 @@ const Skills = () => {
   ];
 
   return (
-    <section id="skills" className="py-20 bg-gray-50 dark:bg-gray-800">
+    <section id="skills" className="py-20 bg-gray-50 dark:bg-gray-900/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Toolbox"
@@ -54,7 +54,7 @@ const Skills = () => {
           subtitle="Technologies I use to build scalable, AI-powered, production-ready software"
         />
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="reveal grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {skillCategories.map((category) => (
             <div
               key={category.title}

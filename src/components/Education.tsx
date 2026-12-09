@@ -3,7 +3,7 @@ import SectionHeader from './SectionHeader';
 
 const Education = () => {
   return (
-    <section id="education" className="py-20 bg-white dark:bg-gray-900">
+    <section id="education" className="py-20 bg-white dark:bg-gray-950">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Background"
@@ -11,7 +11,7 @@ const Education = () => {
           subtitle="Academic foundation that drives my engineering mindset"
         />
 
-        <div className="max-w-3xl mx-auto">
+        <div className="reveal max-w-3xl mx-auto">
           <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-5 sm:p-8 shadow-md hover:shadow-lg transition-shadow duration-300">
             <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-6">
               <div className="flex items-start">

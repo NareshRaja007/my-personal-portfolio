@@ -63,7 +63,7 @@ const Experience = () => {
   ];
 
   return (
-    <section id="experience" className="py-20 bg-white dark:bg-gray-900">
+    <section id="experience" className="py-20 bg-white dark:bg-gray-950">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Career"
@@ -71,7 +71,7 @@ const Experience = () => {
           subtitle={`${experienceYears} of experience in backend engineering, Generative AI, and machine learning`}
         />
 
-        <ol className="relative border-l-2 border-gray-200 dark:border-gray-700 ml-3 sm:ml-4 space-y-10">
+        <ol className="reveal relative border-l-2 border-gray-200 dark:border-gray-800 ml-3 sm:ml-4 space-y-10">
           {experiences.map((experience, index) => {
             const isOpen = expanded[experience.company];
             const points = isOpen ? experience.responsibilities : experience.responsibilities.slice(0, VISIBLE_POINTS);
@@ -79,12 +79,12 @@ const Experience = () => {
             return (
               <li key={experience.company} className="pl-6 sm:pl-10">
                 <span
-                  className={`absolute -left-[9px] mt-1.5 w-4 h-4 rounded-full border-4 border-white dark:border-gray-900 ${
+                  className={`absolute -left-[9px] mt-1.5 w-4 h-4 rounded-full border-4 border-white dark:border-gray-950 ${
                     index === 0 ? 'bg-green-500' : 'bg-blue-600 dark:bg-blue-400'
                   }`}
                   aria-hidden="true"
                 />
-                <div className="bg-gray-50 dark:bg-gray-800 rounded-2xl border border-gray-200/70 dark:border-gray-700/70 p-5 sm:p-7 hover:shadow-lg transition-shadow duration-300">
+                <div className="bg-gray-50 dark:bg-gray-900 rounded-2xl border border-gray-200/70 dark:border-gray-800 p-5 sm:p-7 hover:shadow-lg transition-shadow duration-300">
                   <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-5">
                     <div>
                       <h3 className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-white">
