@@ -7,6 +7,7 @@ const FILTERS: ('All' | Category)[] = ['All', 'Generative AI', 'Enterprise & Dat
 
 const statusStyle = (status: string) => {
   if (status === 'In Production') return 'bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200';
+  if (status === 'Proof of Concept') return 'bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200';
   if (status === 'Completed') return 'bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200';
   return 'bg-yellow-100 dark:bg-yellow-900 text-yellow-800 dark:text-yellow-200';
 };
@@ -20,10 +21,10 @@ const Projects = () => {
       category: "Generative AI",
       description: "Multi-tenant platform that runs AI-driven outbound voice campaigns in English and Indian languages: campaign management, live telephony, real-time speech AI, and post-call reporting.",
       duration: "Sep 2026 - Present",
-      status: "In Production",
+      status: "In Development",
       technologies: ["FastAPI", "PostgreSQL", "Pipecat", "Sarvam STT/TTS", "Google Gemini", "EnableX", "React", "Docker", "AWS"],
       features: [
-        "Real-time STT, LLM and TTS pipeline (Pipecat, Sarvam, Gemini) with about 0.5-0.8s to first audio on the greeting",
+        "Real-time STT, LLM and TTS pipeline (Pipecat, Sarvam, Gemini) for multilingual conversations",
         "Three-service architecture: FastAPI/PostgreSQL backend, React admin UI, and a stateless telephony orchestrator",
         "Multi-tenant campaign engine with scripts, personas, guardrails, scheduling, retries, callbacks and role-based access",
         "PII masking in transcripts and LLM context, plus hard guardrails that block requests for OTPs and passwords",
@@ -39,7 +40,7 @@ const Projects = () => {
       category: "Generative AI",
       description: "Document-to-decision pipeline that classifies and extracts data from underwriting documents with generative AI, validates it against rules, and produces an underwriting analysis for human review.",
       duration: "Jun 2026 - Present",
-      status: "In Production",
+      status: "Proof of Concept",
       technologies: ["FastAPI", "PostgreSQL", "Google Gemini", "AWS S3", "APScheduler", "React", "Docker", "Nginx"],
       features: [
         "Extracts structured data from 12 underwriting document types (proposal form, Aadhaar, PAN, ITR, salary slip, lab reports and more), redacting PII before every LLM call",
@@ -163,7 +164,7 @@ const Projects = () => {
         <SectionHeader
           eyebrow="Work"
           title="Featured Projects"
-          subtitle="Generative AI platforms, a live government portal, and enterprise systems built for production"
+          subtitle="Generative AI platforms and proofs of concept, a live government portal, and enterprise systems"
         />
 
         <div className="flex flex-wrap justify-center gap-2 mb-10" role="tablist" aria-label="Filter projects">

@@ -23,10 +23,10 @@ const Hero = () => {
   };
 
   const systems = [
-    { name: 'voice-agent', flow: 'STT → LLM → TTS', meta: '~0.5–0.8s to first audio' },
-    { name: 'underwriting', flow: '12 doc types → rules → review', meta: 'human-in-the-loop' },
-    { name: 'pii-guard', flow: 'mask → LLM → restore', meta: 'no PII to third parties' },
-    { name: 'iems · mppcb', flow: 'consent & authorization portal', meta: '100K+ tx/day · 99.9% uptime' },
+    { name: 'voice-agent', flow: 'STT → LLM → TTS', meta: 'multilingual outbound calls', status: 'in dev' },
+    { name: 'underwriting', flow: '12 doc types → rules → review', meta: 'life insurance', status: 'poc' },
+    { name: 'pii-guard', flow: 'mask → LLM → restore', meta: 'no PII to third-party LLMs', status: 'in dev' },
+    { name: 'iems · mppcb', flow: 'consent & authorization portal', meta: '100K+ tx/day · 99.9% uptime', status: 'live' },
   ];
 
   const socials = [
@@ -74,7 +74,7 @@ const Hero = () => {
             </h1>
 
             <p className="text-lg text-gray-600 dark:text-gray-400 max-w-xl mx-auto lg:mx-0 mb-6 leading-relaxed">
-              I design and ship production backend and AI platforms: real-time voice agents, LLM document pipelines
+              I build backend and Generative AI platforms: real-time voice agents, LLM document pipelines
               with PII protection, and a state government's live compliance portal. {experienceYears} building with
               Python, FastAPI, Django and Gemini.
             </p>
@@ -133,16 +133,16 @@ const Hero = () => {
                 <span className="w-3 h-3 rounded-full bg-red-400/80" />
                 <span className="w-3 h-3 rounded-full bg-yellow-400/80" />
                 <span className="w-3 h-3 rounded-full bg-green-400/80" />
-                <span className="ml-3 font-mono text-xs text-gray-500 dark:text-gray-400">~/production</span>
+                <span className="ml-3 font-mono text-xs text-gray-500 dark:text-gray-400">~/systems</span>
               </div>
               <ul className="divide-y divide-gray-100 dark:divide-gray-800 font-mono text-sm">
                 {systems.map((sys) => (
                   <li key={sys.name} className="px-5 py-4">
                     <div className="flex items-center justify-between gap-3">
                       <span className="font-semibold text-gray-900 dark:text-white">{sys.name}</span>
-                      <span className="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-green-600 dark:text-green-400">
-                        <span className="w-1.5 h-1.5 rounded-full bg-green-500" />
-                        live
+                      <span className={`inline-flex items-center gap-1.5 text-[11px] uppercase tracking-wider ${sys.status === 'live' ? 'text-green-600 dark:text-green-400' : 'text-amber-600 dark:text-amber-400'}`}>
+                        <span className={`w-1.5 h-1.5 rounded-full ${sys.status === 'live' ? 'bg-green-500' : 'bg-amber-500'}`} />
+                        {sys.status}
                       </span>
                     </div>
                     <div className="mt-1 text-blue-600 dark:text-blue-400">{sys.flow}</div>

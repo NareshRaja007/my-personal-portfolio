@@ -16,7 +16,7 @@ const Experience = () => {
       duration: "March 2026 - Present",
       location: "Bangalore, India",
       responsibilities: [
-        "Built an AI voice-calling platform for outbound insurance campaigns with live English and Indian-language conversations over a real-time STT, LLM and TTS pipeline (Pipecat, Sarvam, Gemini), with about 0.5-0.8s to first audio",
+        "Built an AI voice-calling platform for outbound insurance campaigns with live English and Indian-language conversations over a real-time STT, LLM and TTS pipeline (Pipecat, Sarvam, Gemini)",
         "Built an AI underwriting automation pipeline that extracts data from 12 underwriting document types with Gemini, adds human review, and runs rule-based underwriting analysis",
         "Designed a PII protection layer that detects and masks personal data (Aadhaar, PAN, phone, address, bank details) before any third-party LLM call, keeping customer data out of external model providers",
         "Designed and developed an end-to-end AI document extraction pipeline integrating Google Gemini LLM with structured validation rules across ingestion, extraction, normalization, and output stages",
