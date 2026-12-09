@@ -1,17 +1,15 @@
 import { GraduationCap, Calendar, Award } from 'lucide-react';
+import SectionHeader from './SectionHeader';
 
 const Education = () => {
   return (
     <section id="education" className="py-20 bg-white dark:bg-gray-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-800 dark:text-white mb-4">
-            Education
-          </h2>
-          <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-            Academic foundation that drives my engineering mindset
-          </p>
-        </div>
+        <SectionHeader
+          eyebrow="Background"
+          title="Education"
+          subtitle="Academic foundation that drives my engineering mindset"
+        />
 
         <div className="max-w-3xl mx-auto">
           <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-5 sm:p-8 shadow-md hover:shadow-lg transition-shadow duration-300">

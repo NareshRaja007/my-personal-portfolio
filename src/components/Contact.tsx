@@ -1,7 +1,8 @@
 import { useState, ChangeEvent, FormEvent } from 'react';
-import { Mail, Phone, MapPin, Send, Github, Linkedin, Globe } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, Github, Linkedin } from 'lucide-react';
 import emailjs from 'emailjs-com';
 import { getExperienceText } from '../utils/dateUtils';
+import SectionHeader from './SectionHeader';
 
 const EMAILJS_SERVICE_ID  = import.meta.env.VITE_EMAILJS_SERVICE_ID  as string;
 const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID as string;
@@ -65,14 +66,11 @@ const Contact = () => {
   return (
     <section id="contact" className="py-20 bg-white dark:bg-gray-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-800 dark:text-white mb-4">
-            Get In Touch
-          </h2>
-          <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-            I'm always open to discussing new opportunities and interesting projects
-          </p>
-        </div>
+        <SectionHeader
+          eyebrow="Contact"
+          title="Get In Touch"
+          subtitle="I'm always open to discussing new opportunities and interesting projects"
+        />
 
         <div className="grid md:grid-cols-2 gap-8 md:gap-12">
           {/* Contact Information */}
@@ -130,9 +128,6 @@ const Contact = () => {
                 </a>
                 <a href="https://www.linkedin.com/in/nareshraja7/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-gray-100 dark:bg-gray-800 rounded-lg flex items-center justify-center text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-blue-50 dark:hover:bg-blue-900 transition-colors">
                   <Linkedin className="w-5 h-5" />
-                </a>
-                <a href="#" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-gray-100 dark:bg-gray-800 rounded-lg flex items-center justify-center text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-blue-50 dark:hover:bg-blue-900 transition-colors">
-                  <Globe className="w-5 h-5" />
                 </a>
                 <a 
                   href="https://wa.me/918675053544?text=Hi%20Nareshraja%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20potential%20opportunity%20with%20you." 

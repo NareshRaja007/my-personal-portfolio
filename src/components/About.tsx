@@ -1,5 +1,6 @@
 import { Code, Database, Globe, Brain } from 'lucide-react';
 import { getExperienceText } from '../utils/dateUtils';
+import SectionHeader from './SectionHeader';
 
 const About = () => {
   const experienceYears = getExperienceText();
@@ -18,7 +19,7 @@ const About = () => {
     {
       icon: <Brain className="w-6 h-6" />,
       title: "Generative AI",
-      description: "LLM pipelines with Gemini AI, OLLAMA, and pgvector for intelligent extraction"
+      description: "LLM pipelines with Gemini AI, Ollama, and pgvector for intelligent extraction"
     },
     {
       icon: <Globe className="w-6 h-6" />,
@@ -30,14 +31,11 @@ const About = () => {
   return (
     <section id="about" className="py-20 bg-white dark:bg-gray-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-800 dark:text-white mb-4">
-            About Me
-          </h2>
-          <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-            Passionate about creating innovative software solutions that make a difference
-          </p>
-        </div>
+        <SectionHeader
+          eyebrow="Profile"
+          title="About Me"
+          subtitle="Passionate about creating innovative software solutions that make a difference"
+        />
 
         <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
           <div>
@@ -48,13 +46,14 @@ const About = () => {
               I'm a results-driven Senior Software Engineer with {experienceYears} of experience building scalable
               backend systems, REST APIs, microservices, and high-performance databases. I specialize in
               Python, FastAPI, Django, and Generative AI — integrating Gemini AI and open-source LLMs via
-              OLLAMA to build intelligent, production-ready applications.
+              Ollama to build intelligent, production-ready applications.
             </p>
             <p className="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
               Currently working at iNube Software Solutions as a Senior Software Engineer, building
-              AI-powered applications with FastAPI, React, Gemini AI, and open-source LLMs via OLLAMA,
-              deployed on AWS EC2. Previously at Shyena Solutions, I delivered enterprise-grade Lab
-              Management Systems handling 100K+ daily transactions with 99.9% uptime.
+              AI platforms for insurance: a multilingual voice agent, underwriting automation, and document
+              extraction, with PII masked before any third-party LLM call. Previously at Shyena Solutions, I was a
+              core backend engineer on IEMS, the Madhya Pradesh Pollution Control Board's live compliance portal
+              handling 100K+ daily transactions with 99.9% uptime.
             </p>
             <p className="text-gray-600 dark:text-gray-400 mb-8 leading-relaxed">
               My experience includes working with modern tools like Keycloak for authentication, 

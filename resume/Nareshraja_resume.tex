@@ -1,28 +1,21 @@
 % ATS-Friendly Resume for NARESHRAJA N K
 \documentclass[10pt,letterpaper]{article}
-
-% Packages
 \usepackage[margin=0.5in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{enumitem}
 \usepackage{hyperref}
 \usepackage{titlesec}
+\usepackage{needspace}
 \input{glyphtounicode}
 \pdfgentounicode=1
-
-% Formatting
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 \setlength{\tabcolsep}{0pt}
 \raggedright
 \setlist[itemize]{leftmargin=*, nosep, topsep=2pt, itemsep=2pt}
-
-% Section formatting
 \titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
 \titlespacing*{\section}{0pt}{6pt}{3pt}
-
-% Custom commands
 \newcommand{\resumeItem}[1]{\item\small{#1}}
 \newcommand{\resumeSubheading}[4]{
   \vspace{3pt}
@@ -31,158 +24,139 @@
   \vspace{0pt}
 }
 \newcommand{\resumeProjectHeading}[3]{
+  \needspace{5\baselineskip}
   \vspace{3pt}
   \textbf{#1} \hfill \textit{#3} \\
   \textit{\small #2}
   \vspace{-2pt}
 }
-
 \begin{document}
-
-% Header
 \begin{center}
     {\Huge\textbf{NARESHRAJA N K}}\\[4pt]
 \end{center}
 \begin{center}
-    {\Large Senior Software Engineer}\\[3pt]
+    {\Large Senior Software Engineer \textbar{} Backend \& Generative AI}\\[3pt]
 \end{center}
 \hrule
 \vspace{5pt}
-
 \small +91 8675053544 \textbar{}
 \href{mailto:nandhu.naresh007@gmail.com}{nandhu.naresh007@gmail.com} \textbar{}
 \href{https://www.linkedin.com/in/nareshraja7/}{LinkedIn} \textbar{}
 \href{https://github.com/NareshRaja007}{GitHub} \textbar{}
 \href{https://nareshraja-portfolio.netlify.app/}{Portfolio Website} \textbar{}
 Chennai, Tamil Nadu, India
-
-% SUMMARY
 \section{SUMMARY}
-Results-driven \textbf{Senior Software Engineer} with \textbf{4+ years} of experience building scalable backend systems, REST APIs, microservices, and high-performance PostgreSQL databases. Expertise in \textbf{Python, FastAPI, Django, Generative AI (Google Gemini, OLLAMA), real-time Voice AI agents (Pipecat, STT/LLM/TTS), RAG pipelines, vector search (pgvector), and enterprise AI document-extraction systems}. Built and shipped multiple internal AI proofs of concept into production platforms for insurance and telecom, including an \textbf{AI voice-calling platform} and an \textbf{AI underwriting automation pipeline}. Delivered backend systems handling \textbf{100K+ API requests/day} and improved database query speed by \textbf{40--60\%}. Experienced with \textbf{Docker, Nginx, AWS (EC2, RDS, S3), CI/CD, Apache Cassandra, multi-tenant design, and distributed systems}.
-
-% SKILLS
+Senior Software Engineer with \textbf{4+ years} of experience designing, shipping, and operating production backend and AI platforms for insurance, government, and telecom clients, owning architecture, APIs, deployment, and production support. Strong in \textbf{Python, FastAPI, Django, PostgreSQL, and ScyllaDB}, with hands-on delivery of \textbf{LLM applications (Google Gemini), real-time voice AI agents (Pipecat), RAG and vector search (pgvector)}, and \textbf{privacy-safe AI pipelines with PII redaction}. Built a state government's live environmental compliance portal handling \textbf{100K+ daily transactions}.
 \section{TECHNICAL SKILLS}
-
-\textbf{Programming:} Python, SQL, JavaScript, asyncio \\
-\textbf{Backend:} FastAPI, Django REST Framework, Flask, SQLAlchemy (async), Alembic, Celery, Redis, APScheduler, WebSockets, Microservices, Multi-tenant Architecture \\
-\textbf{AI / GenAI:} Google Gemini LLM, OLLAMA, LLM Integration, Prompt Engineering, Guardrails, RAG Pipelines, sentence-transformers, Vector Search (pgvector), OCR Preprocessing, Human-in-the-Loop Review \\
+\textbf{Languages:} Python, SQL, JavaScript\\
+\textbf{Backend \& Architecture:} FastAPI, Django REST Framework, Flask, SQLAlchemy (async), Alembic, Celery, Redis, APScheduler, WebSockets, MQTT, Microservices, Multi-tenant Design \\
+\textbf{Generative AI:} Google Gemini, Ollama, LLM Integration, Prompt Engineering, Guardrails, PII Detection \& Redaction, RAG Pipelines, Embeddings (sentence-transformers), Vector Search (pgvector), OCR, Human-in-the-Loop Workflows \\
 \textbf{Voice AI:} Pipecat, Real-time STT/LLM/TTS Pipelines, Sarvam, Multilingual Voice Agents, Telephony Integration (EnableX, Exotel, FreJun) \\
-\textbf{Cloud / DevOps:} Docker, Docker Compose, Nginx, Let's Encrypt (TLS), AWS (EC2, RDS, S3), GitHub Actions, MinIO S3, Red Hat OpenShift, CI/CD \\
-\textbf{Databases:} PostgreSQL, pgvector, Apache Cassandra, MySQL, MongoDB, SQLite \\
-\textbf{API \& Security:} REST, JWT, OAuth2, RBAC, Keycloak SSO, Rate Limiting, CORS, Swagger/OpenAPI, MQTT \\
-\textbf{Frontend:} ReactJS, React + Vite, HTML, CSS, Bootstrap, TailwindCSS \\
-\textbf{ML / Data:} Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch, ETL Pipelines \\
-\textbf{Other:} Payment Gateway Integration (Razorpay, PayPhi, Webhooks), Logging \& Monitoring, Root-Cause Analysis, Agile/Scrum \\
-
-% EXPERIENCE
+\textbf{Databases:} PostgreSQL (indexing, partitioning, query tuning), ScyllaDB, pgvector, Redis, MySQL, MongoDB \\
+\textbf{Cloud \& DevOps:} AWS (EC2, RDS, S3), Docker, Docker Compose, Nginx, TLS, MinIO S3, Red Hat OpenShift, GitHub Actions, CI/CD \\
+\textbf{Security \& APIs:} REST, JWT, OAuth2, Keycloak SSO, RBAC, Data Privacy, Audit Logging, Rate Limiting, CORS, Swagger/OpenAPI \\
+\textbf{Frontend:} ReactJS, React + Vite, TailwindCSS, HTML, CSS, Bootstrap \textbar{} \textbf{ML / Data:} Scikit-learn, TensorFlow, PyTorch, Pandas, NumPy, ETL \\
+\textbf{Practices:} System Design, Root-Cause Analysis, Logging \& Monitoring, Payment Gateway Integration (Razorpay, PayPhi), Agile/Scrum \\
 \section{PROFESSIONAL EXPERIENCE}
-
 \resumeSubheading
 {Senior Software Engineer}{March 2026 -- Present}
 {iNube Software Solutions}{Bangalore, India}
 \begin{itemize}
-  \resumeItem{Built an end-to-end \textbf{AI voice-calling platform} for outbound insurance campaigns: live multilingual conversations (English and Tamil) over a real-time STT, LLM and TTS pipeline (\textbf{Pipecat, Sarvam, Google Gemini}) with roughly \textbf{0.5--0.8 s to first audio} on the greeting}
-  \resumeItem{Built an \textbf{AI underwriting automation pipeline} that classifies and extracts data from \textbf{12 underwriting document types} using Gemini, with a human review step and a rule-based underwriting analysis for underwriters}
-  \resumeItem{Designed and developed an \textbf{AI document extraction pipeline} integrating \textbf{Google Gemini LLM} with structured validation across ingestion, extraction, normalization, and output stages for insurance exposure workbooks (PDF, Excel, Word, scanned images)}
-  \resumeItem{Built \textbf{FastAPI} services for file validation, async extraction, master file management, and address verification with presigned \textbf{AWS S3} URLs; implemented class code assignment with \textbf{sentence-transformer embeddings} and \textbf{pgvector} cosine similarity with fuzzy fallback (RAG-style vector search)}
-  \resumeItem{Integrated \textbf{OCR preprocessing} for rotated, skewed, and watermarked documents with confidence-based correction; built \textbf{React + Vite} frontends with real-time status, flag visualization, and Excel/JSON download}
-  \resumeItem{Deployed on \textbf{AWS} (EC2, RDS, S3) with \textbf{Docker Compose, Nginx, and TLS}; ran \textbf{OLLAMA} for open-source LLM inference; diagnosed and fixed production incidents through log-based root-cause analysis}
-  \resumeItem{Delivered multiple internal \textbf{AI proofs of concept} and feature additions across projects, taking validated ideas through to production services}
+  \resumeItem{Architected and delivered production \textbf{Generative AI platforms for insurance}: a multilingual \textbf{AI voice-calling platform}, an \textbf{AI underwriting automation pipeline}, and an \textbf{AI document extraction platform}, built on FastAPI, PostgreSQL, and Google Gemini, taking each from internal proof of concept to production}
+  \resumeItem{Designed a \textbf{PII protection layer} that detects and masks personal data (Aadhaar, PAN, phone, address, bank details) before any third-party LLM call and restores it in trusted services, keeping customer data out of external model providers}
+  \resumeItem{Improved reliability with \textbf{retry with backoff}, provider failover, guardrails, and human-in-the-loop review; owned AWS deployment (EC2, RDS, S3, Docker, Nginx, TLS) and led \textbf{root-cause analysis} on production incidents}
 \end{itemize}
-
 \resumeSubheading
 {Software Engineer}{June 2024 -- March 2026}
 {Shyena Solutions Pvt. Ltd.}{Bangalore, India}
 \begin{itemize}
-  \resumeItem{Architected and deployed \textbf{Django REST APIs} for enterprise Lab Management System serving government clients, handling \textbf{100K+ daily transactions} with 99.9\% uptime}
-  \resumeItem{Optimized \textbf{PostgreSQL} queries reducing response time by \textbf{60\%} through strategic indexing, query tuning, and normalized database design for high-volume laboratory data}
-  \resumeItem{Integrated \textbf{Keycloak SSO} with OAuth2 and JWT for multi-tenant authentication, implementing granular \textbf{RBAC} across \textbf{15+ user roles}}
-  \resumeItem{Integrated \textbf{Razorpay} and \textbf{PayPhi} with secure webhooks, transaction audits, and reconciliation pipelines}
-  \resumeItem{Built real-time notification system using \textbf{WhatsApp API}, Email and SMS reducing communication latency by \textbf{80\%}}
-  \resumeItem{Designed scalable file storage architecture using \textbf{MinIO S3} for managing \textbf{50GB+} monthly document uploads with versioning and access control}
-  \resumeItem{Implemented asynchronous job processing using \textbf{Celery + Redis} for report generation, scheduled tasks, notification pipelines, and background data sync}
-  \resumeItem{Containerized microservices and deployed to \textbf{Red Hat OpenShift} with CI/CD, ensuring zero-downtime rollouts; maintained \textbf{95\%+} test coverage and documented APIs using \textbf{Swagger/OpenAPI}}
+  \resumeItem{Core backend engineer on \textbf{IEMS}, the \textbf{Madhya Pradesh Pollution Control Board's} production environmental compliance portal, owning the platform from design through go-live and support}
+  \resumeItem{Built \textbf{Django REST} services at \textbf{99.9\% uptime}; cut API response time by \textbf{60\%} through PostgreSQL indexing, query-plan tuning, and schema redesign}
+  \resumeItem{Delivered real-time analytics for the \textbf{AutoData CDR system} on ScyllaDB and an \textbf{AI video surveillance system} with MQTT streaming from edge devices}
 \end{itemize}
-
 \resumeSubheading
 {Software Developer}{October 2022 -- May 2024}
 {Pantech ProEd Pvt. Ltd.}{Chennai, India}
 \begin{itemize}
-  \resumeItem{Developed and deployed production ML models using \textbf{Scikit-learn, TensorFlow, and PyTorch} for predictive analytics, achieving \textbf{85--92\%+} accuracy}
-  \resumeItem{Built \textbf{Flask}-based ML inference APIs serving \textbf{1,000+} daily predictions with \textbf{sub-200ms} latency through model optimization and caching strategies}
-  \resumeItem{Processed and analyzed large datasets (\textbf{10M+} records) using \textbf{Pandas} and \textbf{NumPy}, extracting actionable business insights and building \textbf{ETL pipelines}}
-  \resumeItem{Delivered \textbf{20+} technical workshops on Python, ML, and data science to \textbf{500+} students, creating hands-on curriculum and projects}
+  \resumeItem{Built and deployed ML models (\textbf{Scikit-learn, TensorFlow, PyTorch}) for predictive analytics with \textbf{85--92\%+} accuracy, served through \textbf{Flask} APIs at \textbf{sub-200ms} latency for \textbf{1,000+} daily predictions}
+  \resumeItem{Developed full-stack \textbf{Django} and \textbf{Flask} applications, including a Blood Bank Management System and a Bitcoin price prediction app, and built \textbf{ETL pipelines} over \textbf{10M+} records with Pandas and NumPy}
+  \resumeItem{Delivered \textbf{20+} technical workshops on Python, ML, and data science to \textbf{500+} students}
 \end{itemize}
-
-% PROJECTS
+\needspace{8\baselineskip}
 \section{PROJECTS}
-
 \resumeProjectHeading
 {AI Voice Agent Platform for Outbound Insurance Calls}
-{Python, FastAPI, PostgreSQL, Pipecat, Sarvam, Google Gemini, EnableX, React, Docker, AWS}
-{2026 -- Present}
+{FastAPI, PostgreSQL, Pipecat, Sarvam, Google Gemini, EnableX, React, Docker, AWS}
+{Sep 2026 -- Present}
 \begin{itemize}
-  \resumeItem{Built a multi-tenant platform running AI-driven outbound voice campaigns in English and Tamil, using a real-time \textbf{STT, LLM and TTS pipeline} (Pipecat, Sarvam, Gemini) with about \textbf{0.5--0.8 s to first audio}}
-  \resumeItem{Designed a \textbf{three-service architecture}: a FastAPI/PostgreSQL backend that owns business rules, a React admin UI, and a stateless telephony orchestrator that reaches the backend only through an internal API}
-  \resumeItem{Implemented a campaign engine with script, persona, guardrails, scheduling and language configuration, member upload with validation, retry and callback scheduling, and role-based access (super-admin, admin, ops)}
-  \resumeItem{Added \textbf{automatic language switching} and \textbf{text-to-speech failover} (Sarvam with a backup provider); integrated Exotel, FreJun and EnableX behind one \textbf{pluggable telephony interface} (WebSocket media streaming, status callbacks, recordings)}
-  \resumeItem{Built post-call intelligence: transcripts, outcome classification (connected, voicemail, callback requested, human handoff), recordings in S3, cost tracking and reports; added human-handoff routing and \textbf{guardrails} (for example, never requesting OTPs or passwords)}
+  \resumeItem{Built a multi-tenant, multilingual voice-campaign platform on a real-time \textbf{STT, LLM, and TTS pipeline} with language switching and TTS failover}
+  \resumeItem{Designed a \textbf{three-service architecture} with a stateless telephony orchestrator and one \textbf{pluggable telephony interface} (Exotel, FreJun, EnableX) over WebSocket media streaming}
+  \resumeItem{Protected callers with \textbf{PII masking in transcripts and LLM context} and hard guardrails that block requests for OTPs and passwords; added post-call outcome classification, human handoff, and reports}
 \end{itemize}
-
 \resumeProjectHeading
 {AI Life Insurance Underwriting Automation}
-{Python, FastAPI, PostgreSQL, Google Gemini, AWS S3, APScheduler, React, Docker}
-{2026 -- Present}
+{FastAPI, PostgreSQL, Google Gemini, AWS S3, APScheduler, React, Docker}
+{Jun 2026 -- Present}
 \begin{itemize}
-  \resumeItem{Built a document-to-decision pipeline that identifies and extracts structured data from \textbf{12 underwriting document types} (proposal form, Aadhaar, PAN, passport, ITR, salary slip, bank statement, lab reports and more) using Gemini with per-document schemas}
-  \resumeItem{Designed a \textbf{staged workflow} (upload, processing, extraction, human review, rules analysis) with a derived case status, so there is no extra status column that can drift out of sync; added a \textbf{human-in-the-loop review} step with per-run stage events and an audit trail}
-  \resumeItem{Built a \textbf{rule interpreter} that turns Excel rule books into machine-checkable rules with effective-from and effective-to dates, plus a daily \textbf{APScheduler} sweep that activates and expires rules}
-  \resumeItem{Implemented an AI underwriting analysis that evaluates a proposal against all active rules and returns rule-by-rule reasons and a summary; added validation layers and \textbf{retry with backoff} on model calls to cut failed extractions}
+  \resumeItem{Built a pipeline that extracts structured data from \textbf{12 underwriting document types} (proposal form, Aadhaar, PAN, ITR, bank statement, lab reports) with Gemini, \textbf{redacting PII before every LLM call}}
+  \resumeItem{Built a \textbf{rule interpreter} that converts Excel rule books into machine-checkable rules with effective dates, activated and expired by a daily \textbf{APScheduler} job}
+  \resumeItem{Designed a staged workflow with \textbf{human-in-the-loop review}, audit trail, and rule-by-rule AI underwriting analysis; added \textbf{retry with backoff} to cut failed extractions}
 \end{itemize}
-
 \resumeProjectHeading
 {AI Document Extraction Platform}
-{FastAPI, Google Gemini LLM, pgvector, RAG, OCR, AWS S3, React}
+{FastAPI, Google Gemini, pgvector, OCR, AWS S3, React}
 {March 2026 -- Present}
 \begin{itemize}
-  \resumeItem{Engineered end-to-end \textbf{LLM extraction pipeline} (Google Gemini) with multi-stage ingestion, normalization, and quality-flagged Excel output for insurance exposure workbooks}
-  \resumeItem{Implemented \textbf{RAG-style vector search} using sentence-transformer embeddings and pgvector cosine similarity with fuzzy fallback for class code and address validation}
-  \resumeItem{Integrated OCR preprocessing for skewed/watermarked documents; built React UI with real-time status, flag visualization, and Excel/JSON download}
+  \resumeItem{Engineered an LLM extraction pipeline for insurance exposure workbooks (PDF, Excel, Word, scans) with quality-flagged, multi-sheet Excel output and per-record confidence scores}
+  \resumeItem{Implemented \textbf{RAG-style vector search} (sentence-transformers, pgvector, fuzzy fallback) for class code and address validation}
+  \resumeItem{Added \textbf{OCR preprocessing} for skewed and watermarked documents and \textbf{PII masking} of insured details before LLM calls}
 \end{itemize}
-
 \resumeProjectHeading
 {AutoData -- Nigeria CDR Records Management System}
-{Django REST, Cassandra, PostgreSQL, Redis}
+{Django REST, ScyllaDB, PostgreSQL, Redis, React}
 {June 2025 -- March 2026}
 \begin{itemize}
-  \resumeItem{Designed high-throughput ingestion engine processing \textbf{millions of CDR records/day} with batching, validation, normalization, and \textbf{Apache Cassandra} time-series storage}
-  \resumeItem{Built analytics modules: IP trace lookup, MSISDN/IMEI tracking, tower trajectory history, routing-path reconstruction using \textbf{CQL} and partition-optimized queries}
-  \resumeItem{Implemented \textbf{Redis caching} and PostgreSQL partitioning/index tuning for sub-second response times; React dashboards for telecom intelligence teams}
+  \resumeItem{Designed an ingestion engine processing \textbf{millions of CDR records per day} with batching, validation, and normalization into \textbf{ScyllaDB}}
+  \resumeItem{Modelled ScyllaDB partition and clustering keys and wrote \textbf{CQL} for IP trace lookup, MSISDN/IMEI tracking, tower trajectory, and routing paths}
+  \resumeItem{Achieved \textbf{sub-second} responses with \textbf{Redis} caching and PostgreSQL index tuning; React dashboards for investigators}
 \end{itemize}
-
 \resumeProjectHeading
 {Video Management System (VMS)}
 {Django REST, ReactJS, MQTT, Computer Vision, TailwindCSS}
 {March 2025 -- March 2026}
 \begin{itemize}
-  \resumeItem{Built real-time \textbf{AI object detection} system monitoring multiple CCTV feeds (person, cellphone, knife, bottle) using a scalable computer vision inference pipeline}
-  \resumeItem{Designed low-latency \textbf{MQTT} streaming pipeline from edge devices to backend with event processing, alert generation, and distributed ML execution}
-  \resumeItem{Developed responsive \textbf{ReactJS + TailwindCSS} monitoring dashboard with live alerts, camera-level analytics, snapshot previews, and role-based access control}
+  \resumeItem{Built real-time \textbf{AI object detection} across multiple CCTV feeds (person, cellphone, knife, bottle)}
+  \resumeItem{Designed a low-latency \textbf{MQTT} pipeline from edge devices to backend with event processing and alerting}
+  \resumeItem{Delivered a React dashboard with live alerts, camera analytics, snapshots, and role-based access}
 \end{itemize}
-
 \resumeProjectHeading
-{Integrated Environment Management System (IEMS)}
-{Django REST, React, PostgreSQL, Keycloak, Celery, Redis}
+{IEMS -- Integrated Environment Management System, MPPCB (Government, Live)}
+{Django REST, React, PostgreSQL, Keycloak, Celery, Redis, MinIO, OpenShift}
 {June 2024 -- March 2026}
 \begin{itemize}
-  \resumeItem{Engineered enterprise-grade LIMS platform handling \textbf{100K+ daily transactions}; secured with \textbf{Keycloak SSO, OAuth2, JWT, RBAC} across 15+ roles}
-  \resumeItem{Integrated \textbf{Razorpay} and \textbf{PayPhi} payment gateways with secure webhooks, reconciliation workflows, and automated settlement pipelines}
-  \resumeItem{Implemented async job processing via \textbf{Celery + Redis} for reports and notifications; containerized and deployed on \textbf{Red Hat OpenShift} with zero-downtime CI/CD}
+  \resumeItem{Built the backend for a state-wide \textbf{online compliance portal} for industries, covering \textbf{Consent to Establish / Operate} and authorization workflows with multi-level officer review, application tracking, and certificate issuance}
+  \resumeItem{Secured the portal with \textbf{Keycloak SSO, OAuth2, JWT, and RBAC across 15+ roles}; integrated \textbf{Razorpay and PayPhi} fee payments with webhooks and reconciliation}
+  \resumeItem{Ran \textbf{Celery + Redis} async jobs, \textbf{MinIO} storage for \textbf{50GB+} monthly uploads, WhatsApp/SMS/Email alerts, and zero-downtime \textbf{OpenShift} CI/CD}
 \end{itemize}
-
-% EDUCATION
+\resumeProjectHeading
+{Blood Bank Management System}
+{Django, PostgreSQL, JavaScript, Bootstrap}
+{Feb 2024 -- Apr 2024}
+\begin{itemize}
+  \resumeItem{Built a role-based platform for donors, receivers, hospitals, and admins with real-time stock management and threshold alerts}
+  \resumeItem{Implemented \textbf{OTP-based authentication}, blood group validation, and request approval workflows}
+  \resumeItem{Designed a \textbf{PostgreSQL} schema for inventory, donor history, and expiry tracking, with audit logs}
+\end{itemize}
+\resumeProjectHeading
+{Bitcoin Price Prediction Web Application}
+{Flask, Scikit-learn, Pandas, NumPy, JavaScript}
+{Oct 2022 -- Jan 2023}
+\begin{itemize}
+  \resumeItem{Built an end-to-end ML app with time-series models, feature engineering, and auto-refreshing predictions}
+  \resumeItem{Served model inference through a \textbf{Flask REST API} at \textbf{sub-200ms} latency using model optimization and caching}
+  \resumeItem{Added \textbf{JWT authentication}, interactive charts, and historical data analysis with Pandas and NumPy}
+\end{itemize}
 \section{EDUCATION}
 \textbf{Bachelor of Engineering -- Electrical and Electronics Engineering} \hfill Aug 2018 -- Jun 2022 \\
 P. B. College of Engineering \hfill CGPA: 8.2/10
-
 \end{document}

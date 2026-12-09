@@ -35,17 +35,25 @@ const Hero = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
         <div className="text-center">
-          <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold text-gray-800 dark:text-white mb-4 leading-tight">
-            <span className="text-blue-600 dark:text-blue-400">NARESHRAJA</span> N K
+          <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 dark:border-blue-800 bg-white/70 dark:bg-gray-800/70 backdrop-blur px-4 py-1.5 mb-6 text-xs sm:text-sm font-medium text-gray-700 dark:text-gray-300">
+            <span className="relative flex h-2 w-2">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+            </span>
+            Backend &amp; Generative AI Engineer
+          </div>
+
+          <h1 className="text-4xl sm:text-5xl md:text-7xl font-extrabold tracking-tight text-gray-900 dark:text-white mb-4 leading-tight">
+            <span className="bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-400 dark:to-purple-400 bg-clip-text text-transparent">NARESHRAJA</span> N K
           </h1>
 
           <h2 className="text-xl sm:text-2xl md:text-3xl font-semibold text-gray-700 dark:text-gray-300 mb-6">
             Senior Software Engineer
           </h2>
 
-          <p className="text-base sm:text-lg md:text-xl text-gray-600 dark:text-gray-400 mb-6 max-w-3xl mx-auto px-2">
-            Results-driven Senior Software Engineer with {experienceYears} of experience building scalable backend systems,
-            REST APIs, and AI-powered applications using FastAPI, Django, GenAI, and modern cloud infrastructure.
+          <p className="text-base sm:text-lg md:text-xl text-gray-600 dark:text-gray-400 mb-6 max-w-3xl mx-auto px-2 leading-relaxed">
+            I design and ship production backend and AI platforms: real-time voice agents, LLM document pipelines
+            with PII protection, and a state government's live compliance portal, built with Python, FastAPI, Django and Gemini.
           </p>
 
           <div className="flex items-center justify-center text-gray-600 dark:text-gray-400 mb-8">
@@ -82,6 +90,22 @@ const Hero = () => {
               Get In Touch
             </button>
           </div>
+
+          {/* Key numbers */}
+          <dl className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 max-w-3xl mx-auto mb-10 px-2">
+            {[
+              { value: experienceYears.replace(' years', ''), label: 'Years experience' },
+              { value: '3', label: 'GenAI platforms shipped' },
+              { value: '100K+', label: 'Daily transactions' },
+              { value: '15+', label: 'RBAC roles secured' },
+            ].map((stat) => (
+              <div key={stat.label} className="rounded-xl border border-gray-200/80 dark:border-gray-700 bg-white/70 dark:bg-gray-800/60 backdrop-blur px-3 py-4">
+                <dt className="sr-only">{stat.label}</dt>
+                <dd className="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white">{stat.value}</dd>
+                <dd className="text-xs sm:text-sm text-gray-500 dark:text-gray-400 mt-1">{stat.label}</dd>
+              </div>
+            ))}
+          </dl>
 
           {/* Social Icons */}
           <div className="flex justify-center space-x-5 sm:space-x-6 mb-10 sm:mb-12">
