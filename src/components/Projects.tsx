@@ -40,7 +40,7 @@ const Projects = () => {
       category: "Generative AI",
       description: "Document-to-decision pipeline that classifies and extracts data from underwriting documents with generative AI, validates it against rules, and produces an underwriting analysis for human review.",
       duration: "Jun 2026 - Present",
-      status: "Proof of Concept",
+      status: "In Development",
       technologies: ["FastAPI", "PostgreSQL", "Google Gemini", "AWS S3", "APScheduler", "React", "Docker", "Nginx"],
       features: [
         "Extracts structured data from 12 underwriting document types (proposal form, Aadhaar, PAN, ITR, salary slip, lab reports and more), redacting PII before every LLM call",

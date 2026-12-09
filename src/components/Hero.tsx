@@ -24,7 +24,7 @@ const Hero = () => {
 
   const systems = [
     { name: 'voice-agent', flow: 'STT → LLM → TTS', meta: 'multilingual outbound calls', status: 'in dev' },
-    { name: 'underwriting', flow: '12 doc types → rules → review', meta: 'life insurance', status: 'poc' },
+    { name: 'underwriting', flow: '12 doc types → rules → review', meta: 'life insurance', status: 'in dev' },
     { name: 'pii-guard', flow: 'mask → LLM → restore', meta: 'no PII to third-party LLMs', status: 'in dev' },
     { name: 'iems · mppcb', flow: 'consent & authorization portal', meta: '100K+ tx/day · 99.9% uptime', status: 'live' },
   ];
